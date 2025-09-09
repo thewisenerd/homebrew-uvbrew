@@ -3,8 +3,8 @@ class Uvbrew < Formula
 
   desc "create homebrew formulae from a uv package"
   homepage "https://github.com/thewisenerd/uvbrew"
-  url "https://files.pythonhosted.org/packages/6f/73/b03cd909fce83367979889ca3eab738863e018f54cae1f5282752dc82874/uvbrew-0.1.5.tar.gz"
-  sha256 "024bfa726087cc38ff33d6f0e1d21eb667c2b63d117d071cef32471bbb19abfa"
+  url "file:///Users/thewisenerd/works/src/thewisenerd/uvbrew/dist/uvbrew-0.1.7.tar.gz"
+  sha256 "6c27b7940960213a88de21772e12750afbb430ae70dc7eef440aa871b492d0fa"
 
   depends_on "python@3.13"
 
